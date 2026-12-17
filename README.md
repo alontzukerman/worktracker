@@ -127,6 +127,9 @@ single day becomes a 10-minute grid; a multi-day range a **day-by-hour** matrix
 that shows *when* you actually work; all time a calendar. It fills the panel at
 any window size and remembers which you prefer.
 
+**Meetings are drawn hollow**, stacked on your focused time, so you can see when
+they happened and the chart always adds up to the total above it.
+
 ![The dashboard as a day-by-hour heatmap](screenshots/dashboard-heatmap.png)
 
 ### Stats
@@ -175,9 +178,10 @@ collapsing to the same white.
 
 ### Snapshot
 
-Export a shareable card of the range on screen — working hours, how it compares
-to your all-time average, the chart and your top apps. A single day shows its
-hours; a span leads with the total and the average working day behind it.
+Export a shareable card of the range on screen — working hours, how much of them
+was focused time and how much was meetings, how it compares to your all-time
+average, the chart and your top apps. A single day shows its hours; a span leads
+with the total and the average working day behind it.
 Captured at 2× and saved wherever you like.
 
 <img src="screenshots/day-snapshot.png" width="400" alt="An exported snapshot card" />
